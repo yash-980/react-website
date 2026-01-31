@@ -1,0 +1,25 @@
+.logo {
+    height: 80px;   
+    border-radius: 4px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #e3f2fd;
+}
+.navlink {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.navitem {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    display: flex;
+}
