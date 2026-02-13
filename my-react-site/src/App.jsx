@@ -1,21 +1,24 @@
 import Navbar from "./components/Navbar";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { ClerkProvider, SignedIn, SignedOut } from "@clerk/clerk-react";
+import Dashboard from "./components/Dashboard";
+
+
+
 
 function App() {
   return (
-    <div>
-      <Navbar />
 
-      <div className="App">
-        <div className="app">
-          <h1>My React Website</h1>
-          <p>Welcome to my React website.</p>
-          <a href="tel:923128973">
-            <button>Contact Us</button>
-          </a>
-        </div>
-      </div>
-    </div>
+<>
+
+   
+        <Navbar /> 
+         <Dashboard/>    
+
+</>
   );
 }
 
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 export default App;
