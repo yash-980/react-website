@@ -1,7 +1,8 @@
 import { SignedIn, SignedOut } from "@clerk/clerk-react";
+import Weather from "./Weather";
 export default function Dashboard() {
         return (
-      <div style={{padding:40}}>
+      <div>
         <SignedIn>
            <div className="App">
           <div className="app">
@@ -10,6 +11,7 @@ export default function Dashboard() {
             <a href="tel:923128973">
               <button className="text-center">Contact Us</button>
             </a>
+             <Weather/>
           </div>
         </div> 
        
